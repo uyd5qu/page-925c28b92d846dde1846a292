@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-108e7c1520.bigoz.cn/sitemap.xml
